@@ -14,15 +14,14 @@ Use Node.js 22.12 ou superior na linha 22.
 ```bash
 git clone https://github.com/Alexcax/portifolio-alex-versao-final.git
 cd portifolio-alex-versao-final
-git switch entrega-faculdade
 npm install
 npm run dev
 ```
-Validação: `npm run lint`, `npm run build` e `npm run preview`.
+Validação: `npm run lint`, `npm run typecheck`, `npm run build` e `npm run preview`.
 
 ## Arquitetura
 - components: Header, Footer, Layout, Button, Card e Art.
-- pages: Home, About, Skills, Projects, Contact, FinanceCase e Repositories.
+- pages: Home, About, Skills, Projects, Contact, FinanceCase, ClinicCase e Repositories.
 - services: acesso à API pública do GitHub.
 - contexts: estado global do tema.
 - hooks: acesso reutilizável ao tema.
@@ -31,13 +30,13 @@ Validação: `npm run lint`, `npm run build` e `npm run preview`.
 Rotas /, /about, /skills, /projects, /projects/finance-plus, /projects/clinica-integrada e /contact. Tema persistido localmente. Projetos carregados via API pública com estados de carregamento, erro e lista vazia. A API pode limitar requisições anônimas. O formulário de newsletter é demonstrativo e o e-mail de contato é provisório.
 
 ## Publicação
-Na Vercel, importe o repositório, selecione a pasta Portfólio de Alexsander como Root Directory, use Vite, comando npm install, build npm run build e saída dist. O vercel.json configura fallback SPA. Na Netlify, use a mesma pasta e saída dist; public/_redirects configura o fallback.
+Na Vercel, importe o repositório, deixe Root Directory na raiz (./), use Vite, comando npm install, build npm run build e saída dist. O vercel.json configura fallback SPA. Na Netlify, use a raiz e saída dist; public/_redirects configura o fallback.
 
 ## Capturas de tela
 Pendentes de captura real após executar a aplicação: desktop e mobile.
 
 ## Validação
-O workflow do GitHub Actions executa lint e build. Antes da entrega final, confirmar resultado, testar navegação direta e atualização de cada rota, tema persistido, API e layout em desktop e mobile no deploy.
+O workflow do GitHub Actions executa lint, typecheck e build. Antes da entrega final, confirmar resultado, testar navegação direta e atualização de cada rota, tema persistido, API e layout em desktop e mobile no deploy.
 
 ## Reflexão — organização do código
 Separar pages, components e services reduz o acoplamento, facilita a manutenção e permite reutilizar elementos sem duplicar código. As páginas compõem a interface, os componentes encapsulam elementos reutilizáveis e os serviços concentram a comunicação com APIs. Isso facilita testes, evolução e colaboração em projetos maiores.
