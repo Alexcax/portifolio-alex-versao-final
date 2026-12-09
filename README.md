@@ -3,7 +3,7 @@
 Portfólio profissional de um estudante de Engenharia da Computação com foco em desenvolvimento front-end. Apresenta habilidades, projetos, estudos de caso Finance+ e Clínica Integrada e repositórios públicos do GitHub.
 
 ## Acesso
-- [Código-fonte](https://github.com/Alexcax/portifolio-alex-vercel)
+- [Código-fonte](https://github.com/Alexcax/portifolio-alex-versao-final)
 - Deploy: pendente de publicação na Vercel.
 
 ## Tecnologias
@@ -12,10 +12,9 @@ React 19, TypeScript, Vite, Tailwind CSS 4, React Router, Context API, Fetch API
 ## Executar localmente
 Use Node.js 22.12 ou superior na linha 22.
 ```bash
-git clone https://github.com/Alexcax/portifolio-alex-vercel.git
-cd portifolio-alex-vercel
+git clone https://github.com/Alexcax/portifolio-alex-versao-final.git
+cd portifolio-alex-versao-final
 git switch entrega-faculdade
-cd "Portfólio de Alexsander"
 npm install
 npm run dev
 ```

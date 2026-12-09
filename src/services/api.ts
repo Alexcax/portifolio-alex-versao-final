@@ -4,5 +4,5 @@ export async function fetchRepositories(signal?: AbortSignal): Promise<Repositor
   if (!response.ok) throw new Error('Não foi possível carregar os repositórios.')
   const data: unknown = await response.json()
   if (!Array.isArray(data)) throw new Error('Resposta inválida da API.')
-  return data.filter((r): r is Repository => r && typeof r.id === 'number' && typeof r.name === 'string' && typeof r.html_url === 'string' && r.html_url.startsWith('https://github.com/Alexcax/'))
+  return data.filter((r): r is Repository => r && typeof r === 'object' && (r.description === null || typeof r.description === 'string') && (r.language === null || typeof r.language === 'string') && typeof r.id === 'number' && typeof r.name === 'string' && typeof r.html_url === 'string' && r.html_url.startsWith('https://github.com/Alexcax/'))
 }
