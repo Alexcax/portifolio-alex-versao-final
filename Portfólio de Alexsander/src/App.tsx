@@ -1,0 +1,11 @@
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
+import { ThemeProvider } from './contexts/ThemeContext'
+import { Layout } from './components/Layout'
+import { Home } from './pages/Home'
+import { About } from './pages/About'
+import { Skills } from './pages/Skills'
+import { Projects } from './pages/Projects'
+import { Contact } from './pages/Contact'
+import { FinanceCase } from './pages/FinanceCase'
+import { ClinicCase } from './pages/ClinicCase'
+export default function App(){return <ThemeProvider><BrowserRouter><Routes><Route element={<Layout/>}><Route index element={<><Home/><About/><Skills/><Projects/><Contact/></>}/><Route path="about" element={<About/>}/><Route path="skills" element={<Skills/>}/><Route path="projects" element={<Projects/>}/><Route path="projects/finance-plus" element={<FinanceCase/>}/><Route path="projects/clinica-integrada" element={<ClinicCase/>}/><Route path="contact" element={<Contact/>}/><Route path="*" element={<section className="p-12 text-center"><h1>Página não encontrada</h1><Link to="/">Voltar ao início</Link></section>}/></Route></Routes></BrowserRouter></ThemeProvider>}
