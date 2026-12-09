@@ -1,10 +1,10 @@
 # Portfólio de Alexsander
 
-Portfólio profissional de um estudante de Engenharia da Computação com foco em desenvolvimento front-end. Apresenta habilidades, projetos, estudos de caso Finance+ e Clínica Integrada e repositórios públicos do GitHub.
+Portfólio profissional de um estudante de Engenharia da Computação com foco em desenvolvimento front-end. Apresenta habilidades, projetos, estudos de caso Finance+ e Clínica Integrada e acesso ao perfil do GitHub.
 
 ## Acesso
 - [Código-fonte](https://github.com/Alexcax/portifolio-alex-versao-final)
-- Deploy: pendente de publicação na Vercel.
+- Deploy: https://portifolio-alex-versao-final.vercel.app
 
 ## Tecnologias
 React 19, TypeScript, Vite, Tailwind CSS 4, React Router, Context API, Fetch API, localStorage e ESLint.
@@ -21,13 +21,13 @@ Validação: `npm run lint`, `npm run typecheck`, `npm run build` e `npm run pre
 
 ## Arquitetura
 - components: Header, Footer, Layout, Button, Card e Art.
-- pages: Home, About, Skills, Projects, Contact, FinanceCase, ClinicCase e Repositories.
+- pages: Home, About, Skills, Projects, Contact, FinanceCase, ClinicCase.
 - services: acesso à API pública do GitHub.
 - contexts: estado global do tema.
 - hooks: acesso reutilizável ao tema.
 
 ## Funcionalidades
-Rotas /, /about, /skills, /projects, /projects/finance-plus, /projects/clinica-integrada e /contact. Tema persistido localmente. Projetos carregados via API pública com estados de carregamento, erro e lista vazia. A API pode limitar requisições anônimas. O formulário de newsletter é demonstrativo e o e-mail de contato é provisório.
+Rotas /, /about, /skills, /projects, /projects/finance-plus, /projects/clinica-integrada e /contact. Tema persistido localmente. Perfil público consultado via API do GitHub, sem listar repositórios. A API pode limitar requisições anônimas. O formulário de newsletter é demonstrativo e o e-mail de contato é provisório.
 
 ## Publicação
 Na Vercel, importe o repositório, deixe Root Directory na raiz (./), use Vite, comando npm install, build npm run build e saída dist. O vercel.json configura fallback SPA. Na Netlify, use a raiz e saída dist; public/_redirects configura o fallback.
