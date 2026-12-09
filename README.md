@@ -1,6 +1,6 @@
 # Portfólio de Alexsander
 
-Portfólio profissional de um estudante de Engenharia da Computação com foco em desenvolvimento front-end. Apresenta habilidades, projetos, estudos de caso Finance+ e Clínica Integrada e acesso ao perfil do GitHub.
+Portfólio profissional de um estudante de Engenharia da Computação com foco em desenvolvimento Full Stack. Apresenta habilidades, projetos, estudos de caso Finance+ e Clínica Integrada e acesso ao perfil do GitHub.
 
 ## Acesso
 - [Código-fonte](https://github.com/Alexcax/portifolio-alex-versao-final)
