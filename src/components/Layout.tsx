@@ -6,6 +6,6 @@ import { useTheme } from '../hooks/useTheme'
 export function Layout(){
  const {light}=useTheme()
  const {pathname}=useLocation()
- useEffect(()=>{window.scrollTo(0,0); document.documentElement.lang='pt-BR'; document.title=pathname.includes('finance-plus')?'Finance+ — Alexsander':'Alexsander — Dev Front-End'},[pathname])
+ useEffect(()=>{window.scrollTo(0,0); document.documentElement.lang='pt-BR'; document.title=pathname.includes('finance-plus')?'Finance+ — Alexsander':'Alexsander — Dev Full Stack'},[pathname])
  return <div className={'site relative isolate '+(light?'light-theme ':'')+(pathname.includes('finance-plus')?'case-site':'portfolio-site')}><Header/><main className={pathname==='/'?'':'route-content'}><Outlet/></main><Footer/></div>
 }

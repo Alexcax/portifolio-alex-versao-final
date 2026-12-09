@@ -3,7 +3,7 @@ export const assetPathPrefix = '/assets'
 export const sections = ['Home', 'About', 'Skills', 'Project', 'Contact'] as const
 export const filters = ['Best Works', 'App UI', 'Web UI', 'Desktop App UI'] as const
 export const contactLabels = ['Email', 'Phone', 'Linkedin', 'WhatsApp']
-export const email = 'teste@gmail.com'
+export const email = 'alexsandercostacosta@gmail.com'
 export const skillRows = [
   [
     ['HTML', '32dd5.svg', 'ae571.png'], ['CSS 3', '6dab5.svg', '433dc.png'],
