@@ -33,7 +33,14 @@ Rotas /, /about, /skills, /projects, /projects/finance-plus, /projects/clinica-i
 Na Vercel, importe o repositório, deixe Root Directory na raiz (./), use Vite, comando npm install, build npm run build e saída dist. O vercel.json configura fallback SPA. Na Netlify, use a raiz e saída dist; public/_redirects configura o fallback.
 
 ## Capturas de tela
-Pendentes de captura real após executar a aplicação: desktop e mobile.
+Desktop
+<img width="1854" height="1007" alt="image" src="https://github.com/user-attachments/assets/be8247a4-c9a2-4b84-b278-0d949cecc364" />
+
+Mobile
+
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-13 at 11 25 44 PM" src="https://github.com/user-attachments/assets/9ecb031b-2c64-40cf-a38e-5710c6bf2b90" />
+
+
 
 ## Validação
 O workflow do GitHub Actions executa lint, typecheck e build. Antes da entrega final, confirmar resultado, testar navegação direta e atualização de cada rota, tema persistido, API e layout em desktop e mobile no deploy.
